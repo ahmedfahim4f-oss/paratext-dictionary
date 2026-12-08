@@ -4,7 +4,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Digital Humanities](https://img.shields.io/badge/Domain-Digital_Humanities-2b5b84)
-**Live Interactive Demo:** [https://ahmedfahim4f-oss.github.io/paratext-lexicon/](https://ahmedfahim4f-oss.github.io/paratext-lexicon/)
 ### Overview
 An interactive, standalone trilingual digital lexicography web application and visual concept network mapping 152 critical paratextual terms** across **Arabic, English, and French**, based on the theoretical framework of *Al-Mu'jam Al-Mufassir li-'Atabat Al-Nusus* (*المعجم المفسر لعتبات النصوص*) by **Prof. Dr. Azouz Ali Ismail**.
 Designed and engineered by **Ahmed Fahim**, this project transforms static critical terminology into an explorable semantic graph and instant search environment tailored for comparative literature and Digital Humanities researchers.
