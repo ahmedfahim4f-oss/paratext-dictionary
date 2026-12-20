@@ -1,6 +1,7 @@
 # Interactive Trilingual Paratext Lexicon
 ### المعجم المفسر لعتبات النصوص — نسخة رقمية تفاعلية
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascriot&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461346.svg)
 ![Digital Humanities](https://img.shields.io/badge/Domain-Digital_Humanities-2b5b84)
@@ -18,4 +19,9 @@ paratext-lexicon/
 ├── index.html          # Main standalone interactive lexicon & concept network interface
 ├── assets/             # UI screenshots and visual documentation
 └── README.md           # Project documentation and academic citation
-https://doi.org/10.5281/zenodo.25461346
+<p class="doi-citation">
+  Archived on Zenodo: 
+  <a href="https://doi.org/10.5281/zenodo.25461346" target="_blank" rel="noopener">
+    https://doi.org/10.5281/zenodo.25461346٨
+  </a>
+</p>
