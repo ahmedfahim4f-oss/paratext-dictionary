@@ -1,0 +1,43 @@
+/* الخطوط: Cairo بأربعة أوزان (ملفات محلية) */
+
+@font-face {
+   font-family: 'Cairo';
+   font-style: normal;
+   font-weight: 400;
+   font-display: swap;
+   src: url('../fonts/cairo-400.woff2') format('woff2');
+ }
+ @font-face {
+   font-family: 'Cairo';
+   font-style: normal;
+   font-weight: 600;
+   font-display: swap;
+   src: url('../fonts/cairo-600.woff2') format('woff2');
+ }
+ @font-face {
+   font-family: 'Cairo';
+   font-style: normal;
+   font-weight: 700;
+   font-display: swap;
+   src: url('../fonts/cairo-700.woff2') format('woff2');
+ }
+ @font-face {
+   font-family: 'Cairo';
+   font-style: normal;
+   font-weight: 800;
+   font-display: swap;
+   src: url('../fonts/cairo-800.woff2') format('woff2');
+ }
+
+ :root {
+   --teal-dark: #122328;
+   --gold: #D4A446;
+   --burgundy: #8B3A2B;
+   --parchment: #EFE9DD;
+   --parchment-light: #F7F3EB;
+   --ink: #242424;
+   --muted: #7C776F;
+   --border-soft: #DCDAD3;
+   --navy-active: #1B3B5A;
+   --green-btn: #1BA84C;
+ }

@@ -1,0 +1,100 @@
+/* إضافات: مثال المصطلح والإحالات واللمس وأدوات الشبكة */
+
+.modal-example-box {
+  display: none;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background-color: #FBF8F1;
+  border-right: 4px solid var(--gold);
+  border-radius: 6px;
+}
+.modal-example-label {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--burgundy);
+  margin-bottom: 5px;
+}
+.modal-example-text {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0;
+}
+.modal-seealso-section {
+  display: none;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-soft);
+}
+.modal-seealso-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--burgundy);
+  margin-bottom: 8px;
+}
+.seealso-chip {
+  background-color: #FBF4E4;
+  border: 1px solid var(--gold);
+  color: #6B3E07;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.seealso-chip:hover {
+  background-color: var(--gold);
+  color: var(--teal-dark);
+}
+
+/* Touch-device hover & tap refinements */
+.touch-device .letter-btn:hover:not(:disabled),
+.touch-device .term-card:hover,
+.touch-device .cat-pill:hover {
+  transform: none;
+}
+
+/* Network Pan & Zoom Controls */
+.network-zoom-controls {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  display: flex;
+  gap: 5px;
+  z-index: 15;
+  direction: ltr;
+  opacity: 0.42;
+  transition: opacity 0.2s ease;
+}
+.network-zoom-controls:hover,
+.network-zoom-controls:focus-within {
+  opacity: 0.96;
+}
+.network-zoom-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  border: 1px solid rgba(27, 59, 90, 0.16);
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: var(--navy-active);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(18, 35, 40, 0.06);
+  transition: background-color 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+}
+.network-zoom-btn:hover {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: var(--border-soft);
+  transform: translateY(-1px);
+}
+.network-svg.is-panning {
+  cursor: grabbing;
+}
